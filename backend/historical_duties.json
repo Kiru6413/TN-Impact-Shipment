@@ -1,0 +1,802 @@
+[
+  {
+    "hs_code": "8471",
+    "country": "USA",
+    "value": 6494,
+    "duty_paid": 3469,
+    "duty_rate": 0.096,
+    "timestamp": "2025-11-12T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "China",
+    "value": 25032,
+    "duty_paid": 4337,
+    "duty_rate": 0.11,
+    "timestamp": "2025-12-23T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "Germany",
+    "value": 33942,
+    "duty_paid": 633,
+    "duty_rate": 0.124,
+    "timestamp": "2025-03-18T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "India",
+    "value": 10401,
+    "duty_paid": 106,
+    "duty_rate": 0.141,
+    "timestamp": "2025-05-04T19:38:38.868052"
+  },
+  {
+    "hs_code": "8504",
+    "country": "China",
+    "value": 45801,
+    "duty_paid": 1347,
+    "duty_rate": 0.065,
+    "timestamp": "2025-12-06T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "China",
+    "value": 11999,
+    "duty_paid": 3415,
+    "duty_rate": 0.188,
+    "timestamp": "2025-05-16T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "India",
+    "value": 23928,
+    "duty_paid": 2133,
+    "duty_rate": 0.107,
+    "timestamp": "2025-08-05T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "Japan",
+    "value": 3752,
+    "duty_paid": 4642,
+    "duty_rate": 0.144,
+    "timestamp": "2025-09-16T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "China",
+    "value": 33766,
+    "duty_paid": 2564,
+    "duty_rate": 0.141,
+    "timestamp": "2025-03-29T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "India",
+    "value": 11889,
+    "duty_paid": 4535,
+    "duty_rate": 0.143,
+    "timestamp": "2025-10-26T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "UK",
+    "value": 15954,
+    "duty_paid": 4186,
+    "duty_rate": 0.071,
+    "timestamp": "2026-02-16T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "China",
+    "value": 19897,
+    "duty_paid": 4866,
+    "duty_rate": 0.097,
+    "timestamp": "2025-12-18T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "UK",
+    "value": 11625,
+    "duty_paid": 2587,
+    "duty_rate": 0.106,
+    "timestamp": "2026-02-11T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "India",
+    "value": 19549,
+    "duty_paid": 2196,
+    "duty_rate": 0.166,
+    "timestamp": "2025-09-23T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "UK",
+    "value": 38177,
+    "duty_paid": 4237,
+    "duty_rate": 0.235,
+    "timestamp": "2026-02-08T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "UK",
+    "value": 22077,
+    "duty_paid": 4771,
+    "duty_rate": 0.12,
+    "timestamp": "2025-08-20T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "India",
+    "value": 28513,
+    "duty_paid": 2020,
+    "duty_rate": 0.077,
+    "timestamp": "2025-07-19T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "USA",
+    "value": 26513,
+    "duty_paid": 1874,
+    "duty_rate": 0.055,
+    "timestamp": "2025-08-31T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "UK",
+    "value": 39034,
+    "duty_paid": 50,
+    "duty_rate": 0.228,
+    "timestamp": "2025-08-26T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "Germany",
+    "value": 44584,
+    "duty_paid": 1902,
+    "duty_rate": 0.234,
+    "timestamp": "2025-08-21T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "Japan",
+    "value": 41313,
+    "duty_paid": 4459,
+    "duty_rate": 0.16,
+    "timestamp": "2026-02-06T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "Germany",
+    "value": 48934,
+    "duty_paid": 379,
+    "duty_rate": 0.136,
+    "timestamp": "2025-10-26T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "Germany",
+    "value": 19718,
+    "duty_paid": 3145,
+    "duty_rate": 0.107,
+    "timestamp": "2025-07-21T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "India",
+    "value": 16287,
+    "duty_paid": 745,
+    "duty_rate": 0.141,
+    "timestamp": "2025-04-07T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "Germany",
+    "value": 30089,
+    "duty_paid": 660,
+    "duty_rate": 0.233,
+    "timestamp": "2025-09-28T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "Germany",
+    "value": 34656,
+    "duty_paid": 2304,
+    "duty_rate": 0.198,
+    "timestamp": "2026-01-07T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "USA",
+    "value": 6681,
+    "duty_paid": 1998,
+    "duty_rate": 0.145,
+    "timestamp": "2025-04-16T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "Japan",
+    "value": 6501,
+    "duty_paid": 693,
+    "duty_rate": 0.121,
+    "timestamp": "2025-07-16T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "Japan",
+    "value": 22410,
+    "duty_paid": 2174,
+    "duty_rate": 0.101,
+    "timestamp": "2026-03-03T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "China",
+    "value": 33943,
+    "duty_paid": 1289,
+    "duty_rate": 0.21,
+    "timestamp": "2025-04-22T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "Japan",
+    "value": 3036,
+    "duty_paid": 3910,
+    "duty_rate": 0.21,
+    "timestamp": "2025-11-03T19:38:38.868052"
+  },
+  {
+    "hs_code": "8504",
+    "country": "UK",
+    "value": 41106,
+    "duty_paid": 3826,
+    "duty_rate": 0.165,
+    "timestamp": "2025-12-05T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "Japan",
+    "value": 12809,
+    "duty_paid": 1490,
+    "duty_rate": 0.147,
+    "timestamp": "2025-05-11T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "Germany",
+    "value": 13147,
+    "duty_paid": 3848,
+    "duty_rate": 0.051,
+    "timestamp": "2025-03-26T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "Japan",
+    "value": 49763,
+    "duty_paid": 529,
+    "duty_rate": 0.156,
+    "timestamp": "2025-11-09T19:38:38.868052"
+  },
+  {
+    "hs_code": "8504",
+    "country": "Germany",
+    "value": 16785,
+    "duty_paid": 4879,
+    "duty_rate": 0.067,
+    "timestamp": "2025-03-07T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "China",
+    "value": 43777,
+    "duty_paid": 3067,
+    "duty_rate": 0.163,
+    "timestamp": "2025-08-30T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "China",
+    "value": 36463,
+    "duty_paid": 1666,
+    "duty_rate": 0.187,
+    "timestamp": "2025-07-13T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "Japan",
+    "value": 32570,
+    "duty_paid": 2937,
+    "duty_rate": 0.172,
+    "timestamp": "2025-08-25T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "USA",
+    "value": 43849,
+    "duty_paid": 902,
+    "duty_rate": 0.202,
+    "timestamp": "2025-11-06T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "India",
+    "value": 37560,
+    "duty_paid": 761,
+    "duty_rate": 0.178,
+    "timestamp": "2025-03-06T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "Japan",
+    "value": 42726,
+    "duty_paid": 3351,
+    "duty_rate": 0.078,
+    "timestamp": "2025-11-06T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "USA",
+    "value": 2706,
+    "duty_paid": 1258,
+    "duty_rate": 0.222,
+    "timestamp": "2025-04-19T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "India",
+    "value": 46383,
+    "duty_paid": 488,
+    "duty_rate": 0.095,
+    "timestamp": "2025-03-24T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "USA",
+    "value": 11923,
+    "duty_paid": 4874,
+    "duty_rate": 0.205,
+    "timestamp": "2025-04-07T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "Japan",
+    "value": 45251,
+    "duty_paid": 1870,
+    "duty_rate": 0.238,
+    "timestamp": "2025-06-06T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "Japan",
+    "value": 32874,
+    "duty_paid": 517,
+    "duty_rate": 0.094,
+    "timestamp": "2026-02-19T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "Japan",
+    "value": 33837,
+    "duty_paid": 411,
+    "duty_rate": 0.242,
+    "timestamp": "2025-04-05T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "Germany",
+    "value": 44655,
+    "duty_paid": 3303,
+    "duty_rate": 0.171,
+    "timestamp": "2025-08-11T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "UK",
+    "value": 7375,
+    "duty_paid": 3368,
+    "duty_rate": 0.219,
+    "timestamp": "2025-08-22T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "Japan",
+    "value": 23722,
+    "duty_paid": 1130,
+    "duty_rate": 0.085,
+    "timestamp": "2025-06-22T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "China",
+    "value": 48902,
+    "duty_paid": 2376,
+    "duty_rate": 0.203,
+    "timestamp": "2025-10-13T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "India",
+    "value": 8870,
+    "duty_paid": 3322,
+    "duty_rate": 0.119,
+    "timestamp": "2025-09-11T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "USA",
+    "value": 21620,
+    "duty_paid": 4961,
+    "duty_rate": 0.227,
+    "timestamp": "2025-08-25T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "USA",
+    "value": 22855,
+    "duty_paid": 2115,
+    "duty_rate": 0.088,
+    "timestamp": "2026-01-11T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "Japan",
+    "value": 19996,
+    "duty_paid": 1481,
+    "duty_rate": 0.169,
+    "timestamp": "2025-12-01T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "USA",
+    "value": 21788,
+    "duty_paid": 2130,
+    "duty_rate": 0.13,
+    "timestamp": "2025-09-28T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "China",
+    "value": 16486,
+    "duty_paid": 559,
+    "duty_rate": 0.084,
+    "timestamp": "2026-02-01T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "China",
+    "value": 23487,
+    "duty_paid": 611,
+    "duty_rate": 0.102,
+    "timestamp": "2025-12-22T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "India",
+    "value": 6489,
+    "duty_paid": 4934,
+    "duty_rate": 0.184,
+    "timestamp": "2025-03-29T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "China",
+    "value": 24196,
+    "duty_paid": 1089,
+    "duty_rate": 0.118,
+    "timestamp": "2025-03-08T19:38:38.868052"
+  },
+  {
+    "hs_code": "8504",
+    "country": "USA",
+    "value": 44668,
+    "duty_paid": 1927,
+    "duty_rate": 0.14,
+    "timestamp": "2025-04-30T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "India",
+    "value": 27484,
+    "duty_paid": 593,
+    "duty_rate": 0.163,
+    "timestamp": "2025-07-04T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "Germany",
+    "value": 34065,
+    "duty_paid": 2531,
+    "duty_rate": 0.196,
+    "timestamp": "2025-04-03T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "China",
+    "value": 14518,
+    "duty_paid": 755,
+    "duty_rate": 0.194,
+    "timestamp": "2025-09-21T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "UK",
+    "value": 2588,
+    "duty_paid": 1830,
+    "duty_rate": 0.172,
+    "timestamp": "2025-12-24T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "India",
+    "value": 21060,
+    "duty_paid": 934,
+    "duty_rate": 0.087,
+    "timestamp": "2025-05-10T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "China",
+    "value": 49487,
+    "duty_paid": 443,
+    "duty_rate": 0.114,
+    "timestamp": "2025-07-04T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "China",
+    "value": 38469,
+    "duty_paid": 4685,
+    "duty_rate": 0.056,
+    "timestamp": "2025-07-18T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "China",
+    "value": 32234,
+    "duty_paid": 1458,
+    "duty_rate": 0.089,
+    "timestamp": "2025-08-07T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "China",
+    "value": 15435,
+    "duty_paid": 2429,
+    "duty_rate": 0.147,
+    "timestamp": "2026-02-09T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "Japan",
+    "value": 8695,
+    "duty_paid": 3089,
+    "duty_rate": 0.117,
+    "timestamp": "2025-03-06T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "Japan",
+    "value": 11016,
+    "duty_paid": 1793,
+    "duty_rate": 0.084,
+    "timestamp": "2025-09-19T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "Japan",
+    "value": 47468,
+    "duty_paid": 2270,
+    "duty_rate": 0.16,
+    "timestamp": "2026-02-28T19:38:38.868052"
+  },
+  {
+    "hs_code": "8504",
+    "country": "UK",
+    "value": 32559,
+    "duty_paid": 3342,
+    "duty_rate": 0.212,
+    "timestamp": "2025-03-11T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "USA",
+    "value": 26041,
+    "duty_paid": 1444,
+    "duty_rate": 0.093,
+    "timestamp": "2025-07-12T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "UK",
+    "value": 40301,
+    "duty_paid": 4453,
+    "duty_rate": 0.089,
+    "timestamp": "2026-01-15T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "China",
+    "value": 38625,
+    "duty_paid": 1860,
+    "duty_rate": 0.17,
+    "timestamp": "2025-03-22T19:38:38.868052"
+  },
+  {
+    "hs_code": "8504",
+    "country": "Japan",
+    "value": 25053,
+    "duty_paid": 4398,
+    "duty_rate": 0.176,
+    "timestamp": "2025-05-24T19:38:38.868052"
+  },
+  {
+    "hs_code": "8544",
+    "country": "China",
+    "value": 39481,
+    "duty_paid": 1887,
+    "duty_rate": 0.163,
+    "timestamp": "2025-09-07T19:38:38.868052"
+  },
+  {
+    "hs_code": "8504",
+    "country": "Germany",
+    "value": 13934,
+    "duty_paid": 940,
+    "duty_rate": 0.134,
+    "timestamp": "2026-02-01T19:38:38.868052"
+  },
+  {
+    "hs_code": "8504",
+    "country": "Japan",
+    "value": 17531,
+    "duty_paid": 2917,
+    "duty_rate": 0.183,
+    "timestamp": "2025-03-11T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "India",
+    "value": 5840,
+    "duty_paid": 2933,
+    "duty_rate": 0.111,
+    "timestamp": "2025-05-02T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "USA",
+    "value": 49978,
+    "duty_paid": 2147,
+    "duty_rate": 0.24,
+    "timestamp": "2025-09-01T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "India",
+    "value": 45443,
+    "duty_paid": 692,
+    "duty_rate": 0.109,
+    "timestamp": "2025-03-16T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "Germany",
+    "value": 11993,
+    "duty_paid": 2474,
+    "duty_rate": 0.167,
+    "timestamp": "2025-05-30T19:38:38.868052"
+  },
+  {
+    "hs_code": "8528",
+    "country": "Japan",
+    "value": 27528,
+    "duty_paid": 2797,
+    "duty_rate": 0.144,
+    "timestamp": "2025-11-29T19:38:38.868052"
+  },
+  {
+    "hs_code": "8504",
+    "country": "UK",
+    "value": 35851,
+    "duty_paid": 2795,
+    "duty_rate": 0.141,
+    "timestamp": "2026-02-12T19:38:38.868052"
+  },
+  {
+    "hs_code": "8471",
+    "country": "China",
+    "value": 32535,
+    "duty_paid": 2588,
+    "duty_rate": 0.177,
+    "timestamp": "2025-11-19T19:38:38.868052"
+  },
+  {
+    "hs_code": "8473",
+    "country": "Japan",
+    "value": 38848,
+    "duty_paid": 764,
+    "duty_rate": 0.231,
+    "timestamp": "2025-09-01T19:38:38.868052"
+  },
+  {
+    "hs_code": "8504",
+    "country": "China",
+    "value": 36920,
+    "duty_paid": 3280,
+    "duty_rate": 0.101,
+    "timestamp": "2025-09-17T19:38:38.868052"
+  },
+  {
+    "hs_code": "8517",
+    "country": "China",
+    "value": 9003,
+    "duty_paid": 3029,
+    "duty_rate": 0.103,
+    "timestamp": "2025-05-01T19:38:38.874218"
+  },
+  {
+    "hs_code": "8504",
+    "country": "USA",
+    "value": 8521,
+    "duty_paid": 3038,
+    "duty_rate": 0.1,
+    "timestamp": "2025-03-17T19:38:38.874218"
+  },
+  {
+    "hs_code": "8504",
+    "country": "Japan",
+    "value": 21291,
+    "duty_paid": 2971,
+    "duty_rate": 0.172,
+    "timestamp": "2025-10-29T19:38:38.874218"
+  },
+  {
+    "hs_code": "8528",
+    "country": "Japan",
+    "value": 27311,
+    "duty_paid": 3109,
+    "duty_rate": 0.1,
+    "timestamp": "2025-11-04T19:38:38.874218"
+  },
+  {
+    "hs_code": "8544",
+    "country": "UK",
+    "value": 36595,
+    "duty_paid": 3017,
+    "duty_rate": 0.111,
+    "timestamp": "2025-08-27T19:38:38.874218"
+  },
+  {
+    "hs_code": "8471",
+    "country": "Germany",
+    "value": 24071,
+    "duty_paid": 3815,
+    "duty_rate": 0.216,
+    "timestamp": "2025-05-18T19:38:38.874218"
+  },
+  {
+    "hs_code": "8517",
+    "country": "Germany",
+    "value": 43183,
+    "duty_paid": 1060,
+    "duty_rate": 0.114,
+    "timestamp": "2025-05-03T19:38:38.874218"
+  },
+  {
+    "hs_code": "8528",
+    "country": "Germany",
+    "value": 14724,
+    "duty_paid": 2445,
+    "duty_rate": 0.083,
+    "timestamp": "2026-01-21T19:38:38.874218"
+  },
+  {
+    "hs_code": "8504",
+    "country": "India",
+    "value": 23720,
+    "duty_paid": 4886,
+    "duty_rate": 0.082,
+    "timestamp": "2025-07-22T19:38:38.874218"
+  }
+]

@@ -1,0 +1,410 @@
+[
+  {
+    "hs_code": "8517",
+    "keywords": ["mobile", "phone", "wireless", "communication", "smartphone", "cellphone", "handset", "gsm", "4g", "5g", "telephone", "iphone", "samsung", "xiaomi", "oneplus", "android", "headphone", "bluetooth", "earphone", "airpods", "headset"],
+    "description": "Telephone sets, smartphones, and wireless communication devices",
+    "chapter": "85",
+    "duty_rate": {
+      "USA": 0.0,
+      "India": 0.15,
+      "China": 0.08,
+      "Germany": 0.02,
+      "UK": 0.02,
+      "Japan": 0.0,
+      "default": 0.05
+    },
+    "restrictions": ["license required for encryption devices"],
+    "examples": ["iPhone 14", "Samsung Galaxy S23", "Google Pixel 7", "OnePlus 11", "Wireless Headphones", "Bluetooth Headset"]
+  },
+  {
+    "hs_code": "8471",
+    "keywords": ["computer", "laptop", "cpu", "data processing", "pc", "desktop", "notebook", "server", "workstation", "tablet", "macbook", "dell", "hp", "lenovo", "thinkpad", "ipad"],
+    "description": "Automatic data processing machines and units thereof",
+    "chapter": "84",
+    "duty_rate": {
+      "USA": 0.0,
+      "India": 0.1,
+      "China": 0.0,
+      "Germany": 0.0,
+      "UK": 0.0,
+      "Japan": 0.0,
+      "default": 0.03
+    },
+    "restrictions": ["may require WEEE compliance"],
+    "examples": ["MacBook Pro", "Dell XPS", "HP Spectre", "iPad Pro", "ThinkPad"]
+  },
+  {
+    "hs_code": "8504",
+    "keywords": ["charger", "adapter", "power supply", "transformer", "inverter", "converter", "rectifier", "power bank", "usb charger", "wall charger", "battery charger"],
+    "description": "Electrical transformers, static converters and inductors",
+    "chapter": "85",
+    "duty_rate": {
+      "USA": 0.027,
+      "India": 0.18,
+      "China": 0.12,
+      "Germany": 0.027,
+      "UK": 0.027,
+      "Japan": 0.0,
+      "default": 0.05
+    },
+    "restrictions": ["safety certifications required (UL, CE, BIS)"],
+    "examples": ["Phone charger", "Laptop power adapter", "Power bank 20000mAh", "Car inverter"]
+  },
+  {
+    "hs_code": "8544",
+    "keywords": ["cable", "wire", "usb", "electrical cable", "hdmi", "ethernet", "coaxial", "fiber optic", "charging cable", "data cable", "lightning cable", "usb-c", "hdmi cable"],
+    "description": "Insulated wire, cable and other insulated electric conductors",
+    "chapter": "85",
+    "duty_rate": {
+      "USA": 0.035,
+      "India": 0.12,
+      "China": 0.1,
+      "Germany": 0.02,
+      "UK": 0.02,
+      "Japan": 0.0,
+      "default": 0.04
+    },
+    "restrictions": ["low voltage directive compliance"],
+    "examples": ["USB-C cable", "HDMI 2.1 cable", "Ethernet CAT6", "Lightning cable"]
+  },
+  {
+    "hs_code": "8473",
+    "keywords": ["parts", "accessories", "component", "spare", "replacement", "for computer", "for phone", "keyboard", "mouse", "hard drive", "ssd", "ram", "motherboard", "screen", "battery"],
+    "description": "Parts and accessories for computers and office machines",
+    "chapter": "84",
+    "duty_rate": {
+      "USA": 0.0,
+      "India": 0.1,
+      "China": 0.08,
+      "Germany": 0.0,
+      "UK": 0.0,
+      "Japan": 0.0,
+      "default": 0.03
+    },
+    "restrictions": ["may contain batteries - special handling"],
+    "examples": ["Laptop battery", "Computer keyboard", "Wireless mouse", "SSD drive"]
+  },
+  {
+    "hs_code": "8528",
+    "keywords": ["monitor", "screen", "display", "television", "tv", "lcd", "led", "oled", "4k tv", "smart tv", "computer monitor", "gaming monitor"],
+    "description": "Monitors and projectors, not incorporating television reception apparatus",
+    "chapter": "85",
+    "duty_rate": {
+      "USA": 0.0,
+      "India": 0.15,
+      "China": 0.12,
+      "Germany": 0.0,
+      "UK": 0.0,
+      "Japan": 0.0,
+      "default": 0.05
+    },
+    "restrictions": ["energy efficiency labeling required"],
+    "examples": ["Samsung 4K TV", "LG OLED TV", "Dell UltraSharp monitor", "Gaming monitor 144Hz"]
+  },
+  {
+    "hs_code": "8443",
+    "keywords": ["printer", "scanner", "copier", "multifunction", "inkjet", "laser", "all-in-one", "photo printer", "3d printer"],
+    "description": "Printing machinery and photocopiers",
+    "chapter": "84",
+    "duty_rate": {
+      "USA": 0.0,
+      "India": 0.1,
+      "China": 0.08,
+      "Germany": 0.0,
+      "UK": 0.0,
+      "Japan": 0.0,
+      "default": 0.03
+    },
+    "restrictions": ["may contain toner/ink - hazardous material"],
+    "examples": ["HP LaserJet", "Canon inkjet printer", "Epson scanner", "3D printer"]
+  },
+  {
+    "hs_code": "4202",
+    "keywords": ["bag", "case", "cover", "pouch", "sleeve", "backpack", "luggage", "suitcase", "handbag", "travel bag", "laptop bag", "phone case"],
+    "description": "Trunks, suitcases, camera cases, handbags and similar containers",
+    "chapter": "42",
+    "duty_rate": {
+      "USA": 0.08,
+      "India": 0.2,
+      "China": 0.1,
+      "Germany": 0.03,
+      "UK": 0.03,
+      "Japan": 0.0,
+      "default": 0.06
+    },
+    "restrictions": ["leather goods may require CITES permit"],
+    "examples": ["Leather handbag", "Travel suitcase", "Laptop backpack", "Phone case"]
+  },
+  {
+    "hs_code": "9018",
+    "keywords": ["medical", "instrument", "surgical", "medical device", "stethoscope", "thermometer", "blood pressure", "medical equipment", "healthcare", "x-ray", "patient monitor", "surgical gloves", "hospital"],
+    "description": "Medical, surgical, dental or veterinary instruments",
+    "chapter": "90",
+    "duty_rate": {
+      "USA": 0.0,
+      "India": 0.075,
+      "China": 0.04,
+      "Germany": 0.0,
+      "UK": 0.0,
+      "Japan": 0.0,
+      "default": 0.02
+    },
+    "restrictions": ["FDA clearance required", "medical device registration"],
+    "examples": ["Digital thermometer", "Blood pressure monitor", "Stethoscope", "Medical gloves", "X-Ray Machine", "Patient Monitor"]
+  },
+  {
+    "hs_code": "9401",
+    "keywords": ["chair", "seat", "furniture", "office chair", "sofa", "couch", "stool", "bench", "recliner"],
+    "description": "Seats and parts thereof",
+    "chapter": "94",
+    "duty_rate": {
+      "USA": 0.05,
+      "India": 0.2,
+      "China": 0.1,
+      "Germany": 0.03,
+      "UK": 0.03,
+      "Japan": 0.0,
+      "default": 0.06
+    },
+    "restrictions": ["fire safety standards compliance"],
+    "examples": ["Office chair", "Sofa set", "Dining chair", "Gaming chair"]
+  },
+  {
+    "hs_code": "9403",
+    "keywords": ["table", "desk", "cabinet", "shelf", "wardrobe", "furniture", "bed", "drawer", "bookshelf", "nightstand"],
+    "description": "Other furniture and parts thereof",
+    "chapter": "94",
+    "duty_rate": {
+      "USA": 0.05,
+      "India": 0.2,
+      "China": 0.1,
+      "Germany": 0.03,
+      "UK": 0.03,
+      "Japan": 0.0,
+      "default": 0.06
+    },
+    "restrictions": ["formaldehyde emissions standards"],
+    "examples": ["Wooden table", "Office desk", "Wardrobe cabinet", "Bookshelf"]
+  },
+  {
+    "hs_code": "9503",
+    "keywords": ["toy", "game", "doll", "action figure", "board game", "puzzle", "remote control", "rc car", "lego", "playset", "toy car", "teddy bear", "soft toy"],
+    "description": "Toys, games and sports equipment",
+    "chapter": "95",
+    "duty_rate": {
+      "USA": 0.0,
+      "India": 0.2,
+      "China": 0.1,
+      "Germany": 0.0,
+      "UK": 0.0,
+      "Japan": 0.0,
+      "default": 0.04
+    },
+    "restrictions": ["small parts warning", "CE marking for EU"],
+    "examples": ["Lego set", "Remote control car", "Board game", "Action figure", "Toy Cars", "Teddy Bears"]
+  },
+  {
+    "hs_code": "6109",
+    "keywords": ["t-shirt", "shirt", "apparel", "clothing", "garment", "top", "polo", "tee", "cotton shirt"],
+    "description": "T-shirts, singlets and other vests, knitted or crocheted",
+    "chapter": "61",
+    "duty_rate": {
+      "USA": 0.16,
+      "India": 0.2,
+      "China": 0.1,
+      "Germany": 0.12,
+      "UK": 0.12,
+      "Japan": 0.0,
+      "default": 0.1
+    },
+    "restrictions": ["textile labeling required", "fiber content disclosure"],
+    "examples": ["Cotton t-shirt", "Polo shirt", "Graphic tee"]
+  },
+  {
+    "hs_code": "6203",
+    "keywords": ["jeans", "pants", "trousers", "shorts", "denim", "men's wear", "bottoms"],
+    "description": "Men's suits, jackets, trousers, shorts",
+    "chapter": "62",
+    "duty_rate": {
+      "USA": 0.16,
+      "India": 0.2,
+      "China": 0.1,
+      "Germany": 0.12,
+      "UK": 0.12,
+      "Japan": 0.0,
+      "default": 0.1
+    },
+    "restrictions": ["country of origin marking required"],
+    "examples": ["Denim jeans", "Casual pants", "Bermuda shorts"]
+  },
+  {
+    "hs_code": "6403",
+    "keywords": ["shoe", "footwear", "sneaker", "boot", "sandal", "trainer", "athletic shoe", "leather shoe"],
+    "description": "Footwear with outer soles of rubber/leather",
+    "chapter": "64",
+    "duty_rate": {
+      "USA": 0.1,
+      "India": 0.25,
+      "China": 0.1,
+      "Germany": 0.08,
+      "UK": 0.08,
+      "Japan": 0.0,
+      "default": 0.1
+    },
+    "restrictions": ["anti-dumping duties may apply"],
+    "examples": ["Running shoes", "Leather boots", "Casual sneakers", "Sandals"]
+  },
+  {
+    "hs_code": "7013",
+    "keywords": ["glass", "glassware", "drinking glass", "vase", "bowl", "kitchen glass", "tableware"],
+    "description": "Glassware for table, kitchen, toilet, office, indoor decoration",
+    "chapter": "70",
+    "duty_rate": {
+      "USA": 0.05,
+      "India": 0.2,
+      "China": 0.1,
+      "Germany": 0.03,
+      "UK": 0.03,
+      "Japan": 0.0,
+      "default": 0.06
+    },
+    "restrictions": ["fragile - special packaging required"],
+    "examples": ["Drinking glasses", "Glass vase", "Glass bowl set"]
+  },
+  {
+    "hs_code": "8211",
+    "keywords": ["knife", "cutlery", "blade", "pocket knife", "kitchen knife", "scissors", "cutter", "hunting knife", "hunting", "sheath", "sharp blade", "weapon"],
+    "description": "Knives with cutting blades, whether or not serrated",
+    "chapter": "82",
+    "duty_rate": {
+      "USA": 0.03,
+      "India": 0.15,
+      "China": 0.08,
+      "Germany": 0.02,
+      "UK": 0.02,
+      "Japan": 0.0,
+      "default": 0.04
+    },
+    "restrictions": ["age restrictions for import", "weapons regulations"],
+    "examples": ["Chef's knife", "Pocket knife", "Kitchen scissors", "Hunting Knife", "Hunting Knives with Sheath"]
+  },
+  {
+    "hs_code": "8418",
+    "keywords": ["refrigerator", "freezer", "fridge", "cooler", "refrigeration", "ice maker"],
+    "description": "Refrigerators, freezers and other refrigerating equipment",
+    "chapter": "84",
+    "duty_rate": {
+      "USA": 0.02,
+      "India": 0.15,
+      "China": 0.08,
+      "Germany": 0.02,
+      "UK": 0.02,
+      "Japan": 0.0,
+      "default": 0.04
+    },
+    "restrictions": ["refrigerant gas restrictions", "energy efficiency standards"],
+    "examples": ["Household refrigerator", "Deep freezer", "Wine cooler"]
+  },
+  {
+    "hs_code": "8516",
+    "keywords": ["heater", "water heater", "geyser", "hair dryer", "iron", "toaster", "microwave", "oven", "electric kettle"],
+    "description": "Electric water heaters, hair dryers, irons, ovens, toasters",
+    "chapter": "85",
+    "duty_rate": {
+      "USA": 0.03,
+      "India": 0.15,
+      "China": 0.1,
+      "Germany": 0.02,
+      "UK": 0.02,
+      "Japan": 0.0,
+      "default": 0.05
+    },
+    "restrictions": ["safety certifications required"],
+    "examples": ["Electric kettle", "Hair dryer", "Microwave oven", "Clothes iron"]
+  },
+  {
+    "hs_code": "8708",
+    "keywords": ["auto parts", "car parts", "vehicle parts", "automotive", "brake", "bumper", "headlight", "radiator", "mirror", "brake pads", "brake rotors", "automotive parts"],
+    "description": "Parts and accessories for motor vehicles",
+    "chapter": "87",
+    "duty_rate": {
+      "USA": 0.025,
+      "India": 0.15,
+      "China": 0.1,
+      "Germany": 0.03,
+      "UK": 0.03,
+      "Japan": 0.0,
+      "default": 0.04
+    },
+    "restrictions": ["safety standards compliance"],
+    "examples": ["Car brake pads", "Headlight assembly", "Side mirror", "Radiator", "Brake Pads", "Brake Rotors"]
+  },
+  {
+    "hs_code": "8456",
+    "keywords": ["cnc", "milling", "machine", "machinery", "industrial", "machine tool", "cnc machine", "milling machine", "industrial machine"],
+    "description": "Machine tools for working any material by removal of material",
+    "chapter": "84",
+    "duty_rate": {
+      "USA": 0.02,
+      "India": 0.1,
+      "China": 0.08,
+      "Germany": 0.0,
+      "UK": 0.0,
+      "Japan": 0.0,
+      "default": 0.03
+    },
+    "restrictions": ["may require export license"],
+    "examples": ["CNC Milling Machine", "Industrial Cooling System", "Machine Tools"]
+  },
+  {
+    "hs_code": "0804",
+    "keywords": ["avocado", "fruit", "fresh fruit", "avocados", "fresh avocado"],
+    "description": "Dates, figs, pineapples, avocados, guavas, mangoes",
+    "chapter": "08",
+    "duty_rate": {
+      "USA": 0.05,
+      "India": 0.3,
+      "China": 0.15,
+      "Germany": 0.08,
+      "UK": 0.08,
+      "Japan": 0.03,
+      "default": 0.1
+    },
+    "restrictions": ["phytosanitary certificate required"],
+    "examples": ["Fresh Avocados", "Avocados Grade A"]
+  },
+  {
+    "hs_code": "0813",
+    "keywords": ["dried", "fruit", "dried fruit", "mango", "dried mango", "dried slices"],
+    "description": "Fruit, dried, other than that of heading 0801 to 0806",
+    "chapter": "08",
+    "duty_rate": {
+      "USA": 0.05,
+      "India": 0.3,
+      "China": 0.15,
+      "Germany": 0.08,
+      "UK": 0.08,
+      "Japan": 0.03,
+      "default": 0.1
+    },
+    "restrictions": ["phytosanitary certificate required"],
+    "examples": ["Dried Mango Slices", "Dried Fruit"]
+  },
+  {
+    "hs_code": "0901",
+    "keywords": ["coffee", "beans", "coffee beans", "arabica", "robusta"],
+    "description": "Coffee, whether or not roasted or decaffeinated",
+    "chapter": "09",
+    "duty_rate": {
+      "USA": 0.0,
+      "India": 0.1,
+      "China": 0.08,
+      "Germany": 0.0,
+      "UK": 0.0,
+      "Japan": 0.0,
+      "default": 0.02
+    },
+    "restrictions": ["food safety certification"],
+    "examples": ["Coffee Beans", "Arabica Coffee"]
+  }
+]

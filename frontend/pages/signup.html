@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up - AI Customs Assistant</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <h2>🚀 AI Customs Assistant</h2>
+        <h2>Create New Account</h2>
+        
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+        
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+        
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Create a password" required>
+        
+        <!-- Hidden role - always SHIPPER for new users -->
+        <input type="hidden" id="role" value="SHIPPER">
+        
+        <div style="background: #f1f5f9; padding: 15px; border-radius: 10px; margin: 20px 0;">
+            <p style="margin: 0; color: #475569; font-size: 14px;">
+                📝 <strong>Note:</strong> New accounts are created as <strong>Shipper</strong> role only.<br>
+                Admin and Expert roles are fixed and cannot be created.
+            </p>
+        </div>
+        
+        <button onclick="signup()">📝 Sign Up as Shipper</button>
+        
+        <p>Already have an account? <a href="login.html">Login</a></p>
+    </div>
+
+    <script src="../js/auth.js"></script>
+</body>
+</html>

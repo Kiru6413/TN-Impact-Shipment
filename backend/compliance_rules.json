@@ -1,0 +1,57 @@
+{
+  "global": {
+    "banned_hs_codes": ["9304", "3601", "4907"],
+    "value_limit_usd": 2000,
+    "license_required_hs": ["8517", "8471"],
+    "document_requirements": {
+      "invoice": true,
+      "packing_list": true,
+      "cert_of_origin": false
+    }
+  },
+  "countries": {
+    "USA": {
+      "value_limit_usd": 2500,
+      "license_required_hs": ["8517", "8471", "8544"],
+      "restricted_origins": ["Iran", "North Korea", "Syria"],
+      "document_requirements": {
+        "invoice": true,
+        "packing_list": true,
+        "cert_of_origin": true,
+        "fda_form": false
+      },
+      "special_notes": "US Customs requires ISF filing 24hrs before departure"
+    },
+    "China": {
+      "value_limit_usd": 1500,
+      "banned_hs_codes": ["9304", "3601", "4907", "2844"],
+      "license_required_hs": ["8517", "8471"],
+      "document_requirements": {
+        "invoice": true,
+        "packing_list": true,
+        "cert_of_origin": true
+      }
+    },
+    "India": {
+      "value_limit_usd": 2000,
+      "license_required_hs": ["8517"],
+      "restricted_origins": ["Pakistan", "China"],
+      "document_requirements": {
+        "invoice": true,
+        "packing_list": true,
+        "cert_of_origin": false,
+        "bill_of_entry": true
+      }
+    },
+    "Germany": {
+      "value_limit_usd": 3000,
+      "license_required_hs": ["8517", "8471", "8544", "8504"],
+      "document_requirements": {
+        "invoice": true,
+        "packing_list": true,
+        "cert_of_origin": true,
+        "eori_number": true
+      }
+    }
+  }
+}

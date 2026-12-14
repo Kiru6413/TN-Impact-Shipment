@@ -1,0 +1,82 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+
+
+# User uploaded documents
+uploads/
+
+# Generated files
+outputs/
+qr_codes/
+
+# Runtime application data
+backend/audit_log.json
+backend/users.json
+backend/user_shipments.json
+backend/tracking.json
+backend/blockchain_data.json
+backend/hs_learning_history.json
+
+# Generated archives and test documents
+*.zip
+
+# Python environment and secrets
+.env
+.env.*
+!.env.example
+
+
+# Runtime application data
+backend/audit_log.json
+backend/users.json
+backend/user_shipments.json
+backend/tracking.json
+backend/blockchain_data.json
+backend/hs_learning_history.json
+
+# Test documents in project root
+test*.pdf
+test*.xlsx
+test*.csv
+
+# Generated archives
+*.zip
